@@ -2,9 +2,9 @@
 
 | Script | What it does | When to use it |
 | --- | --- | --- |
-| `dev` | Starts the Next.js development server. The explicit `--turbopack` flag documents the Next.js 16 default. | Use during local application development. |
+| `dev` | Starts the Next.js development server on port 4513. The explicit `--turbopack` flag documents the Next.js 16 default. | Use during local application development. |
 | `build` | Creates an optimized production build. The explicit `--turbopack` flag documents the Next.js 16 default. | Use before deploying or verifying production compilation. |
-| `start` | Starts the Next.js production server using an existing build. | Use to run the output of `bun run build`. |
+| `start` | Starts the Next.js production server on port 4513 using an existing build. | Use to run the output of `bun run build`. |
 | `typegen` | Generates Next's route validators into `.next/types` without a full build. | Run before `typecheck` on a clean checkout — the validators only exist once generated, and `typecheck` silently skips page, layout, and route-handler prop validation without them. CI runs this ahead of `typecheck` for that reason. |
 | `typecheck` | Runs TypeScript without emitting files and skips checking dependency declaration files. | Use after TypeScript changes and before review. Pair with `typegen` on a clean checkout. |
 | `test` | Runs all Vitest unit tests once. | Use for local and CI verification. |

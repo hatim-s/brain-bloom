@@ -14,7 +14,7 @@ const AppThemeProvider = ThemeProvider as React.ComponentType<
 
 const defaultUrl = process.env.VERCEL_URL
   ? `https://${process.env.VERCEL_URL}`
-  : "http://localhost:3000";
+  : "http://localhost:4513";
 
 export const metadata = {
   metadataBase: new URL(defaultUrl),

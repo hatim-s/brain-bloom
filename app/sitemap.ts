@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 const defaultUrl = process.env.VERCEL_URL
   ? `https://${process.env.VERCEL_URL}`
-  : "http://localhost:3000";
+  : "http://localhost:4513";
 
 /** Lists intentionally discoverable static pages. */
 function sitemap(): MetadataRoute.Sitemap {

@@ -27,7 +27,7 @@ mindmap, supports AI-assisted branch editing, and stores mindmaps in Convex.
 6. Start the development server with `bun run dev`.
 
 The application is then available at
-[http://localhost:3000](http://localhost:3000).
+[http://localhost:4513](http://localhost:4513).
 
 ### Commands
 
@@ -61,3 +61,9 @@ accepted consequence of the upgrade.
 Authenticated `POST /api/chat` responses expose the active conversation id in
 the `x-sprig-thread-id` response header. The client should retain that value and
 send it as `threadId` on later turns; omitting it starts a new thread.
+
+## Named localhost
+
+Start the local Portless proxy with `portless proxy start --unprivileged`. Register each alias once.
+
+Run `portless alias brain-bloom 4513`, then `bun run dev`. Open [http://brain-bloom.localhost](http://brain-bloom.localhost).

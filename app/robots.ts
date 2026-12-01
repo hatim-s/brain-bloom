@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 const defaultUrl = process.env.VERCEL_URL
   ? `https://${process.env.VERCEL_URL}`
-  : "http://localhost:3000";
+  : "http://localhost:4513";
 
 /** Publishes crawl rules for public discovery and private application routes. */
 function robots(): MetadataRoute.Robots {
